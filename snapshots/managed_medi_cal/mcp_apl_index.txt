@@ -213,7 +213,7 @@ Liability Reporting Requirements (Supersedes APLs 01-002, 11-012 AND 17-021) AP 
 Attachment A: DHCS Excel Template Attachment B: Secure File Transfer Protocol (SFTP) User Manual
 05/10/2021 APL 21-008 Tribal Federally Qualified Health Center Providers APL 21-008 Attachments:
 Attachment 1: Rates for Tribal Federally Qualified Health Centers Attachment 2: List of Tribal
-Federally Qualified Health Center Providers 05/12/2021 Revised: 10/29/2026 APL 21-009 Collecting
+Federally Qualified Health Center Providers 05/12/2021 Revised: 10/20/2026 APL 21-009 Collecting
 Social Determinants of Health Data 08/10/2021 Revised: 02/03/2022 APL 21-010 (Revised) Medi-Cal
 COVID-19 Vaccination Incentive Program APL 21-010 Attachments: Attachment A: Vaccination Incentive
 Program – Health Plan Outcome Metrics Attachment B: Direct Member Incentives Reimbursement Template
