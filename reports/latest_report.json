@@ -1,17 +1,11 @@
 {
-  "generated": "2026-12-08T03:20:48+00:00",
-  "needs_review": [
-    "fqhc_cms_center",
-    "rev_clinics_hospitals_manuals",
-    "rev_obstetrics_manuals",
-    "rev_general_medicine_manuals",
-    "ncci_medicaid_files"
-  ],
+  "generated": "2026-12-15T11:08:49+00:00",
+  "needs_review": [],
   "results": [
     {
       "program": "fpact",
       "id": "fpact_news_archive",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "linkpage",
       "verdict": "unchanged",
       "detail": "",
@@ -29,7 +23,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--00letter",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -47,7 +41,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--0bhwtouse",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -65,7 +59,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--1tocfpact",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -83,7 +77,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--benclinic",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -101,7 +95,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--benfam",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -119,7 +113,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--benfamrel",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -137,7 +131,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--bengrid",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -155,7 +149,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--claimcms",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -173,7 +167,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--claimub",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -191,7 +185,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--clientelig",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -209,7 +203,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--clinic",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -227,7 +221,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--drug",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -245,7 +239,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--drugonsite",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -263,7 +257,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--fam",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -281,7 +275,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--hapid",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -299,7 +293,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--lab",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -317,7 +311,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--office",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -335,7 +329,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--pharm",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -353,7 +347,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--pharmacy",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -371,7 +365,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--progstand",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -389,7 +383,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--provenrollres",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -407,7 +401,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--provrel",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -425,7 +419,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--radif",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -443,7 +437,7 @@
     {
       "program": "fpact",
       "id": "fpact_manual_docs--tarf",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -461,7 +455,7 @@
     {
       "program": "medi_cal_ffs",
       "id": "ffs_tri_fee_schedule",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "binary",
       "verdict": "unchanged",
       "detail": "304 not modified",
@@ -479,7 +473,7 @@
     {
       "program": "medi_cal_ffs",
       "id": "ffs_sb94_fp_fee_schedule",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "binary",
       "verdict": "unchanged",
       "detail": "304 not modified",
@@ -499,10 +493,10 @@
       "id": "mcp_apl_index",
       "checked_at": "2026-12-08T03:19:22+00:00",
       "type": "html",
-      "verdict": "unchanged",
-      "detail": "",
+      "verdict": "UNREACHABLE",
+      "detail": "the server answered 200 with an empty page - no readable text at all, which is a bot check or a truncated response rather than a real edit; the previous baseline is kept",
       "page_updated": "",
-      "shell": false,
+      "shell": true,
       "http": "200",
       "url": "https://www.dhcs.ca.gov/formsandpubs/Pages/AllPlanLetters.aspx",
       "human_url": "",
@@ -515,7 +509,7 @@
     {
       "program": "managed_medi_cal",
       "id": "mcp_boilerplate_contract",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "pdf",
       "verdict": "unchanged",
       "detail": "304 not modified",
@@ -535,11 +529,11 @@
       "id": "mcp_tri_faq",
       "checked_at": "2026-12-08T03:19:22+00:00",
       "type": "pdf",
-      "verdict": "unchanged",
-      "detail": "304 not modified",
+      "verdict": "UNREACHABLE",
+      "detail": "expected a PDF but the server returned an HTML page - the document may have moved or sit behind a bot check; the previous baseline is kept",
       "page_updated": "",
       "shell": false,
-      "http": "304",
+      "http": "200",
       "url": "https://www.dhcs.ca.gov/services/Documents/DirectedPymts/CY-2024-TRI-FAQ-20250312.pdf",
       "human_url": "",
       "registry_keys": "",
@@ -551,10 +545,10 @@
     {
       "program": "fqhc",
       "id": "fqhc_cms_center",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "html",
-      "verdict": "CHANGED",
-      "detail": "content text hash differs",
+      "verdict": "unchanged",
+      "detail": "",
       "page_updated": "",
       "shell": false,
       "http": "200",
@@ -563,22 +557,13 @@
       "registry_keys": "",
       "registry_note": "",
       "note": "G2025 rate, care-management code set, telehealth expiries.",
-      "diff_report": "reports/diffs/20261208T032024Z_fqhc--fqhc_cms_center.md",
-      "codes_touched": [
-        {
-          "code": "10501",
-          "system": "CPT",
-          "direction": "both",
-          "confidence": "medium",
-          "context": "Regulations & Other Supporting Information (PDF) Section 10501 of the Patient Protection and",
-          "page": null
-        }
-      ]
+      "diff_report": "",
+      "codes_touched": []
     },
     {
       "program": "fqhc",
       "id": "fqhc_dhcs_3097_page",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "html",
       "verdict": "unchanged",
       "detail": "",
@@ -596,7 +581,7 @@
     {
       "program": "fqhc",
       "id": "fqhc_rural_manual_docs--rural",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -614,7 +599,7 @@
     {
       "program": "fqhc",
       "id": "fqhc_rural_manual_docs--ruralcd",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -632,7 +617,7 @@
     {
       "program": "fqhc",
       "id": "fqhc_rural_manual_docs--ruralex",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -650,7 +635,7 @@
     {
       "program": "fqhc",
       "id": "fqhc_rural_manual_docs--ruralhosp",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -668,7 +653,7 @@
     {
       "program": "obstetrics",
       "id": "ob_cpsp_manual_docs--pregcom",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -686,7 +671,7 @@
     {
       "program": "obstetrics",
       "id": "ob_cpsp_manual_docs--pregcomexc",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -704,7 +689,7 @@
     {
       "program": "obstetrics",
       "id": "ob_cpsp_manual_docs--pregcomlis",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "manual_list",
       "verdict": "unchanged",
       "detail": "",
@@ -722,7 +707,7 @@
     {
       "program": "revision_notices",
       "id": "rev_inpatient_manuals",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "revision_watch",
       "verdict": "unchanged",
       "detail": "115 sections, no revision-date movement",
@@ -739,10 +724,10 @@
     {
       "program": "revision_notices",
       "id": "rev_clinics_hospitals_manuals",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "revision_watch",
-      "verdict": "REVISION_NOTICE",
-      "detail": "1 of 247 manual sections moved: 'Physician-Administered Drugs (PADs) Special Billing (physician spec)' revised 2026-11-16 -> 2026-12-01",
+      "verdict": "unchanged",
+      "detail": "247 sections, no revision-date movement",
       "page_updated": "",
       "shell": "",
       "http": "",
@@ -756,10 +741,10 @@
     {
       "program": "revision_notices",
       "id": "rev_obstetrics_manuals",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "revision_watch",
-      "verdict": "REVISION_NOTICE",
-      "detail": "1 of 173 manual sections moved: 'Physician-Administered Drugs (PADs) Special Billing (physician spec)' revised 2026-11-16 -> 2026-12-01",
+      "verdict": "unchanged",
+      "detail": "173 sections, no revision-date movement",
       "page_updated": "",
       "shell": "",
       "http": "",
@@ -773,10 +758,10 @@
     {
       "program": "revision_notices",
       "id": "rev_general_medicine_manuals",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "revision_watch",
-      "verdict": "REVISION_NOTICE",
-      "detail": "1 of 230 manual sections moved: 'Physician-Administered Drugs (PADs) Special Billing (physician spec)' revised 2026-11-16 -> 2026-12-01",
+      "verdict": "unchanged",
+      "detail": "230 sections, no revision-date movement",
       "page_updated": "",
       "shell": "",
       "http": "",
@@ -790,10 +775,10 @@
     {
       "program": "ncci",
       "id": "ncci_medicaid_files",
-      "checked_at": "2026-12-08T03:19:22+00:00",
+      "checked_at": "2026-12-15T11:07:39+00:00",
       "type": "linkpage",
-      "verdict": "LINKS_CHANGED",
-      "detail": "+7 link(s) added, -7 removed | added: /files/zip/medicaid-ncci-q1-2027-change-report.zip; /files/zip/medicaid-ncci-q1-2027-mue-edits-dme-services.zip; /files/zip/medicaid-ncci-q1-2027-mue-edits-outpatient-hospital-services.zip; /files/zip/medicaid-ncci-q1-2027-mue-edits-practitioner-services.zip; /files/zip/medicaid-ncci-q1-2027-ptp-edits-dme-services.zip; /files/zip/medicaid-ncci-q1-2027-ptp-edits-outpatient-hospital-services.zip; /files/zip/medicaid-ncci-q1-2027-ptp-edits-practitioner-services.zip | removed: /files/zip/medicaid-ncci-2026-q3-change-report-effective-07012026.zip; /files/zip/medicaid-ncci-2026-q3-mue-edits-durable-medical-equipment-services.zip; /files/zip/medicaid-ncci-2026-q3-mue-edits-outpatient-hospital-services.zip; /files/zip/medicaid-ncci-2026-q3-mue-edits-practitioner-services.zip; /files/zip/medicaid-ncci-2026-q3-ptp-edits-durable-medical-equipment.zip; /files/zip/medicaid-ncci-2026-q3-ptp-edits-hospital-outpatient-services.zip; /files/zip/medicaid-ncci-2026-q3-ptp-edits-practitioner-services.zip",
+      "verdict": "unchanged",
+      "detail": "",
       "page_updated": "",
       "shell": false,
       "http": "200",
