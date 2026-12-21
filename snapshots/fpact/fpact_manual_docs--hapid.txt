@@ -2,8 +2,8 @@
 hap id
 1
 Family PACT – Health Access Programs (HAP) Identification Number
-‹‹Health Access Programs (HAP) Identification Number
-Page updated: January 2025
+Health Access Programs (HAP) Identification Number
+Page updated: December 2026
 The following section contains information about the requirements pertaining to Health
 Access Programs (HAP) Identification Number. Additionally, this section includes information
 with regards to the requirements for using the Family Planning, Access, Care and Treatment
@@ -30,10 +30,10 @@ Provider Access to Family PACT Portal
 Upon enrollment into the Family PACT Program, the site certifier identified on the PAVE
 application will be emailed access to the Family PACT Portal.
 HAP Identification Number
-The following list details the HAP Identification Number data elements collected from the
-CEC form (DHCS 4461):
+‹‹The following list details the HAP Identification Number data elements collected from the
+Family PACT Program Client Eligibility Certification (CEC) Application form (DHCS 4461):››
 • Medi-Cal card number
-• Medi-Cal card number issue date (optional)››
+• Medi-Cal card number issue date (optional)
 [[page 2]]
 hap id
 2
